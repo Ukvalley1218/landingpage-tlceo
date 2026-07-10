@@ -1267,7 +1267,7 @@ and receiving
                                                 <img
   loading="lazy"
   src={award.img}
-  alt={`${award.label} – Dr Dhiraj Jain The Growth Playbook award`}
+  alt={`${award.label} – Dhiraj Jain The Growth Playbook award`}
   className="w-full h-full object-contain"
 />
 
@@ -1298,7 +1298,7 @@ and receiving
                                                        <img
   loading="lazy"
   src={award.img}
-  alt={`${award.label} – Dr Dhiraj Jain The Growth Playbook award`}
+  alt={`${award.label} – Dhiraj Jain The Growth Playbook award`}
   className="w-full h-full object-contain"
 />
 
@@ -1424,7 +1424,7 @@ and receiving
           <div className="flex-1 flex justify-center   lg:justify-end sm: -mt-2 -mb-14  ">
             <img 
               src={bookshadowimg}
-  alt="The Lazy CEO Book by Dr Dhiraj Jain showing business growth and entrepreneurship strategies"             
+  alt="The Lazy CEO Book by Dhiraj Jain showing business growth and entrepreneurship strategies"             
    className="max-w-full h-auto md:h-[400px]  lg:h-[452px] w-[517.3910217285156px] ml-25 md:ml-30 lg:ml-0 xl:ml-0 drop-shadow-xl mr-25 mt-2"
             />
           </div>
@@ -1505,7 +1505,7 @@ and receiving
           <div className="flex justify-center mt-8 sm:mt-15">
             <img loading = "lazy"
               src={yourNewImage}
-  alt="The Lazy CEO book cover by Dr Dhiraj Jain – business growth and entrepreneurship guide"
+  alt="The Lazy CEO book cover by Dhiraj Jain – business growth and entrepreneurship guide"
               className="
       w-[100%]          /* Bigger on very small screens */
       sm:w-[85%]       /* Bigger on small screens */
@@ -1680,7 +1680,7 @@ and receiving
                 <div className="flex justify-center md:justify-center md:-mt-10 lg:mt-10 ">
                   <img
                     src={video1}
-                      alt="The Lazy CEO book concept illustration showing leadership and business automation by Dr Dhiraj Jain"
+                      alt="The Lazy CEO book concept illustration showing leadership and business automation by Dhiraj Jain"
 
                     className=" max-w-[600px] object-cover xl:max-w-[1400px] sm:max-w-[300px] w-full  md:max-w-[250px] xl:h-[256px]  lg:w-[400px] h-[230px] rounded-lg "
                     autoPlay
@@ -1747,7 +1747,7 @@ and receiving
                 <img 
                   loading="lazy"
                   src={add2}
-  alt="The Lazy CEO book by Dr Dhiraj Jain explaining how CEOs build self-running companies and scale businesses"
+  alt="The Lazy CEO book by Dhiraj Jain explaining how CEOs build self-running companies and scale businesses"
                   className="w-full max-w-[350px] sm:max-w-[400px] md:max-w-[350px] lg:max-w-[540px] h-auto rounded-lg shadow-xl object-cover"
                 />
               </div>
@@ -1802,7 +1802,7 @@ and receiving
                 <img 
                   loading="lazy"
                   src={add3}
-  alt="The Lazy CEO book by Dr Dhiraj Jain showing leadership frameworks for building system-driven companies"
+  alt="The Lazy CEO book by Dhiraj Jain showing leadership frameworks for building system-driven companies"
                   className="w-full max-w-[350px] sm:max-w-[400px] md:max-w-[380px] md:h-[290px] lg:max-w-[570px] rounded-lg shadow-xl "
                 />
               </div>

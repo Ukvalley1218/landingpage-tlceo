@@ -1412,7 +1412,7 @@ const fetchLocation = async () => {
                       {product.name}
                     </h4>
                     <p className="text-sm text-gray-500 mb-4">
-                      by Dr.Mamata Dhiraj Jain
+                      by Mamata Dhiraj Jain
                     </p>
 
                     {/* Hardcopy Option */}
