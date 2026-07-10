@@ -20,7 +20,7 @@ const ReturnPolicy=()=> {
     {/* ---------------- Organisation Details ---------------- */}
     <section className="prose prose-md max-w-none mb-6">
       <p>
-        <strong>Owner Name:</strong> Dr. Dhiraj Kantilal Jain
+        <strong>Owner Name:</strong> Dhiraj Kantilal Jain
       </p>
       <p>
         <strong>Email ID:</strong>{" "}
@@ -252,7 +252,7 @@ const ReturnPolicy=()=> {
         className="hover:text-blue-600 cursor-pointer"
       >
         {" "}
-        Dr. Dhiraj Jain.{" "}
+        Dhiraj Jain.{" "}
       </a>
       All Rights Reserved.      </p>
     </footer>

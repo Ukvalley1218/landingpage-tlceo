@@ -171,7 +171,7 @@
 //             </center>
 //             <div className='w-[1259px] h-[215px]'>
 //                 <center className="text-[16px] sm:text-[18px] lg:text-[18px] text-white mt-5 leading-relaxed text-left">
-//                     Dr. Mamata Dhiraj Jain has been recognised for her academic excellence
+//                     Mamata Dhiraj Jain has been recognised for her academic excellence
 //                     and pioneering innovations in real estate. She earned her{" "}
 //                     <span className="text-[#FFCD9B] font-bold">PhD in 2025 </span>
 //                     for groundbreaking research on FDI and Dubai’s Property Market

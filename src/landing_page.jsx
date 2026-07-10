@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 // import MarqueeContent from './'
-import book from './assets/hero_img.webp'
+import book from './assets/hero_img.png'
 import bestseller from './assets/bestseller.png'
 import workedwith from './assets/workedwith.png'
 import yourNewImage from './assets/testimonials (1).webp'
@@ -1009,7 +1009,7 @@ const TestimonialCard = ({ quote, name, title, location }) => (
                 </h2>
 
                 <h3 className="text-[18px] ml-3 sm:text-[22px] md:text-[27px] font-bold text-[#1E466F]">
-                  Dr. Dhiraj Jain
+                  Dhiraj Jain
                 </h3>
 
                <ul className="list-disc pl-5 sm:pl-6 space-y-3 text-[14px] sm:text-[16px] md:text-[18px] text-justify max-w-[700px] mx-auto md:mx-0">
@@ -1062,7 +1062,7 @@ const TestimonialCard = ({ quote, name, title, location }) => (
 
         <div className="mx-auto py-8 text-justify px-2 sm:px-6">
           <p className="w-full max-w-[1259px] text-[15px] sm:text-[17px] lg:text-[18px] text-white leading-relaxed mx-auto">
-            Dr. Dhiraj Jain has been honoured with prestigious recognitions such as
+            Dhiraj Jain has been honoured with prestigious recognitions such as
             <span className="font-bold text-[#FFCD9B]"> The Economic Times Indo Global Leaders Award, </span>
             being listed among the
             <span className="font-bold text-[#FFCD9B]"> Most Influential CEOs, </span>
@@ -1481,7 +1481,7 @@ and receiving
           A company grows when its CEO stops managing everything and starts empowering everyone.
         </p>
         <p className="text-[#FFCD9B] text-center text-xl md:text-2xl font-medium">
-          —Dr. Dhiraj Jain
+          —Dhiraj Jain
         </p>
       </div>
     </div>
@@ -1794,7 +1794,7 @@ and receiving
                   Our Approach to Leadership Changes How You See Your Work
                 </h2>
                 <p className="w-full text-sm md:text-base lg:text-[16px] text-[#000000BF] leading-relaxed mt-4 md:mt-6 px-2 md:px-0 text-center md:text-justify w-full">
-                  By following Dr. Dhiraj Jain's proven frameworks, CEOs and leaders are transforming their businesses into system-driven organisations. They are creating companies that work for them instead of draining their time, energy, and creativity.
+                  By following Dhiraj Jain's proven frameworks, CEOs and leaders are transforming their businesses into system-driven organisations. They are creating companies that work for them instead of draining their time, energy, and creativity.
                 </p>
               </div>
 
@@ -2188,7 +2188,7 @@ and receiving
         className="hover:text-blue-600 cursor-pointer"
       >
         {" "}
-        Dr. Dhiraj Jain.{" "}
+        Dhiraj Jain.{" "}
       </a>
       All Rights Reserved.
     </p>

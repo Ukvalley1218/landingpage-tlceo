@@ -22,7 +22,7 @@
 //               </h2>
 
 //               <h3 className="text-[20px] sm:text-[24px] md:text-[27px] font-bold text-[#5B3EA8]">
-//                 Dr. Mamata Dhiraj Jain
+//                 Mamata Dhiraj Jain
 //               </h3>
 
 //               <ul className="list-disc pl-5 sm:pl-6 space-y-3 text-[15px] sm:text-[16px] md:text-[18px] text-left max-w-[700px] mx-auto md:mx-0">
